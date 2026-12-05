@@ -2,7 +2,6 @@
 // SPDX-License-Identifier: MIT
 plugins {
     alias(libs.plugins.convention.kmp)
-    alias(libs.plugins.android.library.kmp)
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.compose)
     alias(libs.plugins.app.platform)

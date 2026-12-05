@@ -3,7 +3,6 @@
 
 plugins {
     alias(libs.plugins.convention.kmp)
-    alias(libs.plugins.android.library.kmp)
     alias(libs.plugins.metro)
     alias(libs.plugins.burst)
     alias(libs.plugins.sqldelight)
