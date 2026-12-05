@@ -16,13 +16,14 @@ appPlatform {
 
 sqldelight { databases { register("SpotDb") { packageName.set("dev.whosnickdoglio.spot") } } }
 
-kotlin {
-    android {
-        namespace = "dev.whosnickdoglio.spot.db"
-        compileSdk { version = release(37) }
+convention {
+    targets {
+        android()
+        jvm()
     }
-    jvm()
+}
 
+kotlin {
     sourceSets {
         androidMain.dependencies { implementation(libs.sqldelight.android) }
 

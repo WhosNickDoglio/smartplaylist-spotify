@@ -9,8 +9,12 @@ appPlatform {
     enableModuleStructure(true)
 }
 
-kotlin {
-    jvm()
+convention {
+    targets {
+        jvm()
+    }
+}
 
+kotlin {
     sourceSets { commonMain.dependencies { api(libs.coroutines.core) } }
 }

@@ -9,6 +9,8 @@ appPlatform {
     enableModuleStructure(true)
 }
 
-kotlin {
-    jvm()
+convention {
+    targets {
+        jvm()
+    }
 }

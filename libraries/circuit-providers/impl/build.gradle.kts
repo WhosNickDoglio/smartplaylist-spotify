@@ -10,8 +10,13 @@ appPlatform {
     enableModuleStructure(true)
 }
 
+convention {
+    targets {
+        jvm()
+    }
+}
+
 kotlin {
-    jvm()
     sourceSets {
         commonMain.dependencies {
             api(libs.circuit.foundation)

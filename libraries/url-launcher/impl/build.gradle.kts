@@ -14,13 +14,14 @@ appPlatform {
     enableModuleStructure(true)
 }
 
-kotlin {
-    android {
-        namespace = "dev.whosnickdoglio.spot.url.impl"
-        compileSdk { version = release(37) }
+convention {
+    targets {
+        android()
+        jvm()
     }
-    jvm()
+}
 
+kotlin {
     sourceSets {
         commonMain.dependencies {
             api(project(":libraries:url-launcher:public"))

@@ -10,13 +10,14 @@ appPlatform {
     enableModuleStructure(true)
 }
 
-kotlin {
-    android {
-        namespace = "dev.whosnickdoglio.spot.concurrency.tesing"
-        compileSdk { version = release(37) }
+convention {
+    targets {
+        android()
+        jvm()
     }
-    jvm()
+}
 
+kotlin {
     sourceSets {
         androidMain.dependencies {
             api(libs.coroutines.android)

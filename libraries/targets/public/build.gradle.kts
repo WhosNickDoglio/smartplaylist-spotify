@@ -10,10 +10,9 @@ appPlatform {
     enableModuleStructure(true)
 }
 
-kotlin {
-    android {
-        namespace = "dev.whosnickdoglio.spot.targets"
-        compileSdk { version = release(37) }
+convention {
+    targets {
+        android()
+        jvm()
     }
-    jvm()
 }

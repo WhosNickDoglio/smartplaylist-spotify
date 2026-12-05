@@ -16,13 +16,14 @@ appPlatform {
     enableModuleStructure(true)
 }
 
-kotlin {
-    android {
-        namespace = "dev.whosnickdoglio.spot.settings.impl"
-        compileSdk { version = release(37) }
+convention {
+    targets {
+        android()
+        jvm()
     }
-    jvm()
+}
 
+kotlin {
     sourceSets {
         commonMain.dependencies {
             api(project(":features:settings:public"))
