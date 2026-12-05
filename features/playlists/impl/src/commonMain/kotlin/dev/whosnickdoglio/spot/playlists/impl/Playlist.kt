@@ -44,14 +44,15 @@ internal fun PlaylistScreen(state: PlaylistCircuit.State, modifier: Modifier = M
 @Composable
 private fun PlaylistItem(playlist: Playlist, modifier: Modifier = Modifier) {
     ListItem(
-        headlineContent = { Text(playlist.title) },
         overlineContent = { Text("Synced 10/10/26 11am") },
         trailingContent = { Text("SYNC") },
         supportingContent = {
             Text("Music from your followed artists released in the last 30 days")
         },
         modifier = modifier.wrapContentSize(),
-    )
+    ) {
+        Text(playlist.title)
+    }
 }
 
 @Preview

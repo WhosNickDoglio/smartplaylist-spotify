@@ -11,12 +11,12 @@ kotlin = "2.4.21"
 detekt = "2.0.0-alpha.7"
 jdk = "26"
 jdkTarget = "17"
-compose-jb = "1.12.2"
+compose-jb = "1.13.0"
 circuit = "0.39.0"
 work = "2.12.0"
 sqldelight = "2.4.1"
 plugin = "0.6.0"
-composeBom = "2026.09.00"
+composeBom = "2026.11.01"
 eithernet = "2.0.0"
 cryptography = "0.6.0"
 roborazzi = "1.80.0"
@@ -85,7 +85,7 @@ compose-ui-tooling = { module = "org.jetbrains.compose.ui:ui-tooling", version.r
 compose-foundation = { module = "org.jetbrains.compose.foundation:foundation", version.ref = "compose-jb" }
 compose-runtime = { module = "org.jetbrains.compose.runtime:runtime", version.ref = "compose-jb" }
 compose-ui = { module = "org.jetbrains.compose.ui:ui", version.ref = "compose-jb" }
-compose-material3 = { module = "org.jetbrains.compose.material3:material3", version = "1.11.0-alpha07" }
+compose-material3 = { module = "org.jetbrains.compose.material3:material3", version = "1.13.0" }
 compose-ui-backhandler = { module = "org.jetbrains.compose.ui:ui-backhandler", version.ref = "compose-jb" }
 
 coil = { module = "io.coil-kt.coil3:coil-compose", version.ref = "coil" }
