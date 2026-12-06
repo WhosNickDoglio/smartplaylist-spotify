@@ -79,17 +79,11 @@ dependencies {
     implementation(project(":libraries:targets:public"))
     implementation(project(":libraries:url-launcher:impl"))
     implementation(libs.androidx.activity.compose)
-    implementation(libs.androidx.browser)
     implementation(libs.androidx.compose.material3)
     implementation(libs.androidx.compose.ui)
     implementation(libs.androidx.compose.ui.graphics)
-    implementation(libs.androidx.compose.ui.tooling.preview)
-    implementation(libs.androidx.core)
     implementation(libs.androidx.startup)
-    implementation(libs.androidx.workmanager)
-    implementation(libs.circuit.codegen.annotations)
     implementation(libs.circuit.foundation)
-    implementation(libs.circuit.serialization)
     implementation(libs.circuitx.android)
     implementation(libs.circuitx.gesture)
     implementation(libs.circuitx.nav)
@@ -98,10 +92,6 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.leakcanary)
-
-    androidTestImplementation(platform(libs.androidx.compose.bom))
-    androidTestImplementation(libs.androidx.compose.ui.test.junit4)
-    androidTestImplementation(libs.androidx.workmanager.test)
 
     coreLibraryDesugaring(libs.desugar)
 }
