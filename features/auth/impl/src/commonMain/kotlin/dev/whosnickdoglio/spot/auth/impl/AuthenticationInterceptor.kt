@@ -24,7 +24,7 @@ internal class AuthInterceptor(private val tokenRepository: SpotifyTokenProvider
             if (screen is ProtectedScreen && tokenRepository.getTokens() == null) {
                 // Rewrite to login screen with original destination as a parameter
                 // return InterceptedGoToResult.Rewrite(LoginScreen(afterLoginDestination = screen))
-                return@runBlocking InterceptedGoToResult.Rewrite(AuthScreen)
+                return@runBlocking InterceptedGoToResult.Rewrite(AuthScreen())
             }
             return@runBlocking NavigationInterceptor.Skipped
         }

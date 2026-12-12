@@ -24,7 +24,7 @@ internal class MainActivity(
 ) : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        val backStack = deepLinkHandler.parse(intent) ?: listOf(PlaylistScreen)
+        val backStack = listOf(PlaylistScreen) + deepLinkHandler.parse(intent).orEmpty()
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         val app = appFactory.create(this, backStack)
