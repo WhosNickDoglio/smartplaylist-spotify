@@ -104,7 +104,7 @@ livewire-ktor = { module = "com.livewire-kt.livewire:plugin-network-ktor", versi
 livewire-preferences = { module = "com.livewire-kt.livewire:plugin-preferences", version.ref = "livewire" }
 livewire-compose = { module = "com.livewire-kt.livewire:plugin-recomposition", version.ref = "livewire" }
 
-datetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version = "0.8.0-0.6.x-compat" }
+datetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version = "0.9.0-0.6.x-compat" }
 
 circuit-foundation = { module = "com.slack.circuit:circuit-foundation", version.ref = "circuit" }
 circuit-codegen-annotations = { module = "com.slack.circuit:circuit-codegen-annotations", version.ref = "circuit" }
