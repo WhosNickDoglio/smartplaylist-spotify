@@ -37,7 +37,7 @@ dependencyResolutionManagement {
 plugins {
     id("com.gradle.develocity") version "4.6.2"
     id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
-    id("com.gradle.common-custom-user-data-gradle-plugin") version "2.8.0"
+    id("com.gradle.common-custom-user-data-gradle-plugin") version "2.8.1"
     id("com.fueledbycaffeine.spotlight") version "1.8.0"
     id("org.jetbrains.kotlinx.kover.aggregation") version "0.9.11"
     id("io.github.ben-manes.versions") version "0.67.0"
